@@ -1,0 +1,1 @@
+Click a command in the sidebar to see its usage.
