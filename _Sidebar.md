@@ -3,15 +3,15 @@
 <details>
 <summary> <a href=https://github.com/MrSpookyAngel/tidalcordrs/wiki/Commands>Commands</a> </summary>
 
-- [Ping](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Ping)
-- [Join](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Join)
-- [Volume](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Volume)
-- [Play](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Play)
-- [Pause](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Pause)
-- [Resume](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Resume)
-- [Skip](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Skip)
-- [Stop](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Stop)
-- [Current](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Current)
-- [Leave](https://github.com/MrSpookyAngel/tidalcordrs/wiki/Leave)
+- [ping](https://github.com/MrSpookyAngel/tidalcordrs/wiki/ping)
+- [join](https://github.com/MrSpookyAngel/tidalcordrs/wiki/join)
+- [volume](https://github.com/MrSpookyAngel/tidalcordrs/wiki/volume)
+- [play](https://github.com/MrSpookyAngel/tidalcordrs/wiki/play)
+- [pause](https://github.com/MrSpookyAngel/tidalcordrs/wiki/pause)
+- [resume](https://github.com/MrSpookyAngel/tidalcordrs/wiki/resume)
+- [skip](https://github.com/MrSpookyAngel/tidalcordrs/wiki/skip)
+- [stop](https://github.com/MrSpookyAngel/tidalcordrs/wiki/stop)
+- [current](https://github.com/MrSpookyAngel/tidalcordrs/wiki/current)
+- [leave](https://github.com/MrSpookyAngel/tidalcordrs/wiki/leave)
 
 </details>
