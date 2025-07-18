@@ -1,5 +1,3 @@
-# Ping
-
 ## Usage
 
 `!ping`
