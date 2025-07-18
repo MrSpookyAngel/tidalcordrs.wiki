@@ -2,10 +2,9 @@
 
 `!ping`
 
+## Aliases
+* `ping`
+
 ## Description
 
-Checks if the bot is responsive
-
-## Response
-
-The bot responds with `Pong!`
+Checks if the bot is responsive. The bot responds with `Pong!`
