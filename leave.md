@@ -1,5 +1,4 @@
 ## Usage
-
 `!leave`
 
 ## Aliases
@@ -7,5 +6,4 @@
 * `disconnect`
 
 ## Description
-
 The bot will leave its currently connected voice channel.
