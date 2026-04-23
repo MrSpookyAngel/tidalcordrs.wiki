@@ -1,5 +1,4 @@
 ## Usage
-
 `!ping`
 
 ## Aliases
