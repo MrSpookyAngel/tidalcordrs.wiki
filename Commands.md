@@ -1,4 +1,4 @@
-All commands use the prefix defined in your config. The default is `!`, therefore, that will be used in the wiki.
+All commands use the prefix defined in your config. The default prefix is `!`, therefore, that will be used in the wiki.
 
 Click a command in the sidebar (or below) to see its usage.
 
