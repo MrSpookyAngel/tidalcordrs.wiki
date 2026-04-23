@@ -1,5 +1,4 @@
 ## Usage
-
 `!skip`
 
 ## Aliases
@@ -7,5 +6,4 @@
 * `s`
 
 ## Description
-
 Skips the current track. The next track immediately starts playing.
