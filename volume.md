@@ -1,5 +1,4 @@
 ## Usage
-
 `!volume <number>`
 
 ## Aliases
