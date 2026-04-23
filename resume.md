@@ -1,5 +1,4 @@
 ## Usage
-
 `!resume`
 
 ## Aliases
@@ -7,5 +6,4 @@
 * `unpause`
 
 ## Description
-
 Resumes the currently paused track.
