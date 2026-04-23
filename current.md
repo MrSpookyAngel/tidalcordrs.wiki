@@ -1,5 +1,4 @@
 ## Usage
-
 `!current`
 
 ## Aliases
@@ -10,5 +9,4 @@
 * `playing`
 
 ## Description
-
 The bot responds with information about the current track.
